@@ -8,7 +8,7 @@
 #include <mutex>
 
 #define SERVER_HOST "127.0.0.1"
-#define PORT 18080
+#define PORT 8080
 
 std::mutex printMutex;
 

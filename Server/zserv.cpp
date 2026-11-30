@@ -10,7 +10,7 @@
 
 #pragma comment(lib, "ws2_32.lib")
 
-#define PORT 18080
+#define PORT 8080
 
 std::mutex coutMutex;
 std::list<SOCKET> clients;
